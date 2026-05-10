@@ -1,0 +1,13 @@
+task,representation,truth_partition,k,ari,silhouette,n_items
+oral_vowels,acoustic,front_back,2,0.5555555555555556,0.3107029160351337,9
+oral_vowels,acoustic,height,3,0.21739130434782608,0.40535231562251683,9
+oral_vowels,whisper_layer6,front_back,2,-0.1111111111111111,0.10711446404457092,9
+oral_vowels,whisper_layer6,height,3,-0.043478260869565216,0.12229916453361511,9
+oral_vowels,whisper_layer20,front_back,2,0.0,0.030917750671505928,9
+oral_vowels,whisper_layer20,height,3,-0.07746478873239436,0.033301129937171936,9
+oral_vowels,xlsr_layer3,front_back,2,0.0,0.09528842568397522,9
+oral_vowels,xlsr_layer3,height,3,0.16923076923076924,0.12783212959766388,9
+oral_vowels,xlsr_layer9,front_back,2,-0.1111111111111111,0.10333022475242615,9
+oral_vowels,xlsr_layer9,height,3,-0.043478260869565216,0.10317990183830261,9
+oral_vowels,xlsr_layer18,front_back,2,0.2222222222222222,0.07191741466522217,9
+oral_vowels,xlsr_layer18,height,3,-0.043478260869565216,0.10696716606616974,9

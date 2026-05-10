@@ -1,0 +1,6 @@
+comparison,representation_1,representation_2,mantel_spearman_r,p_value,n_tokens,n_pairs,max_tokens_per_phoneme,n_permutations
+acoustic_vs_whisper_layer6,acoustic_F1F2,whisper_layer6,0.34908133389489154,0.001,887,392941,80,999
+acoustic_vs_whisper_layer20,acoustic_F1F2,whisper_layer20,0.2985567546955091,0.001,887,392941,80,999
+acoustic_vs_xlsr_layer3,acoustic_F1F2,xlsr_layer3,0.35197351801627363,0.001,887,392941,80,999
+acoustic_vs_xlsr_layer9,acoustic_F1F2,xlsr_layer9,0.3481916028565852,0.001,887,392941,80,999
+acoustic_vs_xlsr_layer18,acoustic_F1F2,xlsr_layer18,0.3819449474733443,0.001,887,392941,80,999

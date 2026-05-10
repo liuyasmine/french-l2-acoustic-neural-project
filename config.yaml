@@ -1,0 +1,166 @@
+paths:
+  raw_dir: "data/wav_et_textgrids"
+  metadata: "data/metadata_RUFR.csv"
+
+outputs:
+  tokens: "data/processed/tokens.csv"
+  acoustic_features: "features/acoustic/features_acoustic.csv"
+  acoustic_norm: "features/acoustic/features_acoustic_norm.csv"
+  missing_by_phoneme: "results/tables/missing_by_phoneme.csv"
+  missing_by_group: "results/tables/missing_by_group.csv"
+  missing_by_phoneme_group: "results/tables/missing_by_phoneme_group.csv"
+  vowel_space_plot: "results/figures/vowel_space_L1_L2.png"
+  acoustic_variability_table: "results/tables/acoustic_variability_by_vowel.csv"
+  acoustic_variability_plot: "results/figures/acoustic_variability_by_vowel.png"
+  acoustic_distance_table: "results/tables/acoustic_interphoneme_distances.csv"
+  acoustic_distance_heatmap_L1: "results/figures/acoustic_distance_heatmap_L1.png"
+  acoustic_distance_heatmap_L2: "results/figures/acoustic_distance_heatmap_L2.png"
+  acoustic_dendrogram_L1: "results/figures/acoustic_dendrogram_L1.png"
+  acoustic_dendrogram_L2: "results/figures/acoustic_dendrogram_L2.png"
+  whisper_pattern: "features/whisper/features_whisper_layer{layer}.npz"
+  whisper_pca_pattern: "features/whisper/features_whisper_layer{layer}_pca{dim}.npz"
+  whisper_pca_plot_pattern: "results/figures/whisper_layer{layer}_pca2_by_phoneme.png"
+  whisper_variability_table_pattern: "results/tables/whisper_layer{layer}_variability_by_phoneme.csv"
+  whisper_variability_plot_pattern: "results/figures/whisper_layer{layer}_variability_by_phoneme.png"
+  whisper_distance_table_pattern: "results/tables/whisper_layer{layer}_interphoneme_distances.csv"
+  whisper_distance_heatmap_pattern: "results/figures/whisper_layer{layer}_distance_heatmap.png"
+  whisper_dendrogram_pattern: "results/figures/whisper_layer{layer}_dendrogram.png"
+  xlsr_pattern: "features/xlsr/features_xlsr_layer{layer}.npz"
+  xlsr_pca_pattern: "features/xlsr/features_xlsr_layer{layer}_pca{dim}.npz"
+  xlsr_pca_pattern: "features/xlsr/features_xlsr_layer{layer}_pca{dim}.npz"
+  xlsr_pca_plot_pattern: "results/figures/xlsr_layer{layer}_pca2_by_phoneme.png"
+  xlsr_variability_table_pattern: "results/tables/xlsr_layer{layer}_variability_by_phoneme.csv"
+  xlsr_variability_plot_pattern: "results/figures/xlsr_layer{layer}_variability_by_phoneme.png"
+  xlsr_distance_table_pattern: "results/tables/xlsr_layer{layer}_interphoneme_distances.csv"
+  xlsr_distance_heatmap_pattern: "results/figures/xlsr_layer{layer}_distance_heatmap.png"
+  xlsr_dendrogram_pattern: "results/figures/xlsr_layer{layer}_dendrogram.png"
+  acoustic_descriptive_stats: "results/tables/acoustic_descriptive_stats.csv"
+  acoustic_f1_variance_decomposition: "results/tables/acoustic_f1_variance_decomposition.csv"
+  acoustic_vowel_chart_ellipses: "results/figures/acoustic_vowel_chart_ellipses.png"
+  acoustic_boxplot_F1: "results/figures/acoustic_boxplot_F1_by_group.png"
+  acoustic_boxplot_F2: "results/figures/acoustic_boxplot_F2_by_group.png"
+  acoustic_intraspeaker_variability_plot: "results/figures/acoustic_intraspeaker_variability.png"
+  whisper_umap_pattern: "features/whisper/features_whisper_layer{layer}_umap2.npz"
+  xlsr_umap_pattern: "features/xlsr/features_xlsr_layer{layer}_umap2.npz"
+  neural_plot_pattern: "results/figures/neural_{model}_layer{layer}_{method}_by_{colour}.png"
+  neural_descriptive_metrics: "results/tables/neural_dr_descriptive_metrics.csv"
+  rsm_mantel_correlations: "results/tables/rsm_mantel_correlations.csv"
+  acoustic_l1_l2_tests: "results/tables/acoustic_l1_l2_tests.csv"
+  acoustic_gender_tests: "results/tables/acoustic_gender_tests.csv"
+  neural_l1_l2_permutation_tests: "results/tables/neural_l1_l2_permutation_tests.csv"
+  interphoneme_distance_matrices: "results/tables/interphoneme_distance_matrices_long.csv"
+  interphoneme_distance_mantel: "results/tables/interphoneme_distance_mantel.csv"
+  interphoneme_bootstrap_ci: "results/tables/interphoneme_bootstrap_ci.csv"
+  phoneme_classifier_summary: "results/tables/phoneme_classifier_summary.csv"
+  phoneme_classifier_per_class_f1: "results/tables/phoneme_classifier_per_class_f1.csv"
+  phoneme_classifier_predictions: "results/tables/phoneme_classifier_predictions.csv"
+  phoneme_classifier_mcnemar: "results/tables/phoneme_classifier_mcnemar.csv"
+  confusion_matrix_pattern: "results/figures/confusion_matrix_{representation}.png"
+  lme_model_summary: "results/tables/lme_model_summary.csv"
+  lme_question_results: "results/tables/lme_question_results.csv"
+  rope_acoustic_contrasts: "results/tables/rope_acoustic_contrasts.csv"
+  rope_neural_contrasts: "results/tables/rope_neural_contrasts.csv"
+  rope_summary: "results/tables/rope_summary.csv"
+  forest_acoustic_F1_rope: "results/figures/forest_acoustic_F1_rope.png"
+  forest_acoustic_F2_rope: "results/figures/forest_acoustic_F2_rope.png"
+  forest_neural_rope: "results/figures/forest_neural_rope.png"
+  clustering_vowels_ari: "results/tables/clustering_vowels_ari.csv"
+  clustering_vowel_assignments: "results/tables/clustering_vowel_assignments.csv"
+  clustering_cv_boundary_ari: "results/tables/clustering_cv_boundary_ari.csv"
+  clustering_cv_assignments: "results/tables/clustering_cv_assignments.csv"
+  clustering_speakers_ari: "results/tables/clustering_speakers_ari.csv"
+  clustering_speaker_assignments: "results/tables/clustering_speaker_assignments.csv"
+  clustering_vowel_dendrogram_pattern: "results/figures/clustering_vowels_{representation}.png"
+  clustering_cv_dendrogram_pattern: "results/figures/clustering_cv_{representation}.png"
+  clustering_speaker_dendrogram_pattern: "results/figures/clustering_speakers_{representation}.png"
+
+clustering:
+  min_tokens_per_phoneme: 20
+  consonants:
+    - "p"
+    - "t"
+    - "k"
+    - "s"
+    - "ʃ"
+    - "m"
+    - "n"
+    - "l"
+    - "ʁ"
+    - "j"
+    - "w"
+  oral_vowels:
+    - "i"
+    - "e"
+    - "ɛ"
+    - "a"
+    - "ɑ"
+    - "o"
+    - "ɔ"
+    - "u"
+    - "y"
+    - "ø"
+    - "œ"
+    
+rope:
+  bootstrap_iterations: 2000
+  random_state: 42
+  acoustic_rope_hz: 20
+  min_tokens_per_group: 20
+
+interphoneme:
+  min_tokens_per_phoneme: 20
+  bootstrap_iterations: 1000
+  random_state: 42
+  selected_pairs:
+    - ["e", "ɛ"]
+    - ["o", "ɔ"]
+    - ["y", "u"]
+    - ["i", "e"]
+    - ["a", "ɑ"]
+
+stats:
+  alpha: 0.05
+  n_permutations: 5000
+  random_state: 42
+  min_tokens_per_group: 20
+
+rsm:
+  max_tokens_per_phoneme: 80
+  random_state: 42
+  n_permutations: 999
+
+xlsr:
+  model_name: "facebook/wav2vec2-large-xlsr-53"
+  layers:
+    - 3
+    - 9
+    - 18
+  sampling_rate: 16000
+
+whisper:
+  model_name: "openai/whisper-medium"
+  layers:
+    - 6
+    - 20
+  sampling_rate: 16000
+  max_audio_seconds: 30
+
+pca:
+  dims:
+    - 2
+    - 5
+    - 50
+  random_state: 42
+
+umap:
+  n_neighbors: 15
+  min_dist: 0.1
+  random_state: 42
+
+acoustics:
+  max_formant_female: 5000
+  max_formant_male: 4500
+  n_formants: 5
+  long_vowel_threshold_ms: 80
+  pitch_floor: 75
+  pitch_ceiling: 600

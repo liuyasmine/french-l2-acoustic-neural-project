@@ -1,0 +1,35 @@
+question,item,value,detail
+Q8_ICC,acoustic_F1,0.030204062705661547,ICC from null model for /a/
+Q8_ICC,whisper_layer6_PC1,0.05316730478600215,ICC from null model for /a/
+Q8_ICC,whisper_layer20_PC1,0.06788955102606586,ICC from null model for /a/
+Q9_L1_gender_interaction,acoustic_F1_interaction,0.027359248945601676,L2:Male p-value for /a/
+Q9_L1_gender_interaction,acoustic_F2_interaction,0.8437253014299433,L2:Male p-value for /a/
+Q9_L1_gender_interaction,whisper_layer6_PC1_interaction,0.8323212628669523,L2:Male p-value for /a/
+Q9_L1_gender_interaction,whisper_layer20_PC1_interaction,0.6485449129468311,L2:Male p-value for /a/
+Q10_marginal_R2,xlsr_layer3:PC5,0.3133641020560057,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer3:PC4,0.20906101911771546,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer6:PC3,0.0641325172682198,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer6:PC4,0.05951759680964811,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer18:PC5,0.0446967006834121,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer20:PC2,0.035826195140037556,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer6:PC2,0.03214580625899666,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer20:PC1,0.021476055753495604,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer3:PC1,0.01695124460379842,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer6:PC1,0.016251046877451943,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer9:PC1,0.014171768426132643,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer6:PC5,0.01366361929216809,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer3:PC3,0.012387689016378168,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer3:PC2,0.012249485476759383,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer9:PC4,0.011355922662701476,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,acoustic:F2_mid_lobanov,0.005835804755995234,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer20:PC4,0.00500304345394247,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer9:PC3,0.004883854429380222,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer9:PC2,0.00412290176537647,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer18:PC4,0.0030444016529449372,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer18:PC1,0.0028858219530354997,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer20:PC3,0.002304710174243946,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer18:PC2,0.0020224976428964187,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer18:PC3,0.0017063044486240902,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,xlsr_layer9:PC5,0.0015484980520367386,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,whisper_layer20:PC5,0.0014207705743431393,Marginal R2 for main-effects model on /a/
+Q10_marginal_R2,acoustic:F1_mid_lobanov,0.0001826239625421617,Marginal R2 for main-effects model on /a/

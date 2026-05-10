@@ -1,0 +1,7 @@
+task,representation,truth_partition,k,ari,silhouette,n_items
+consonant_vowel_boundary,acoustic,cv_class,2,0.0477326968973747,0.5033421742422408,19
+consonant_vowel_boundary,whisper_layer6,cv_class,2,0.08856088560885608,0.0547233447432518,19
+consonant_vowel_boundary,whisper_layer20,cv_class,2,0.039711191335740074,0.0321371927857399,19
+consonant_vowel_boundary,xlsr_layer3,cv_class,2,0.19393939393939394,0.05374184250831604,19
+consonant_vowel_boundary,xlsr_layer9,cv_class,2,-0.03636363636363636,0.04462715610861778,19
+consonant_vowel_boundary,xlsr_layer18,cv_class,2,0.19393939393939394,0.056274086236953735,19

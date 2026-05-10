@@ -1,0 +1,8 @@
+representation,n_total,n_valid,n_equivalent,n_non_equivalent,n_indeterminate,n_not_available,proportion_non_equivalent
+acoustic_F1_mid,11,9,0,1,8,2,0.1111111111111111
+acoustic_F2_mid,11,9,0,4,5,2,0.4444444444444444
+whisper_layer20,11,9,9,0,0,2,0.0
+whisper_layer6,11,9,8,0,1,2,0.0
+xlsr_layer18,11,9,6,0,3,2,0.0
+xlsr_layer3,11,9,4,2,3,2,0.2222222222222222
+xlsr_layer9,11,9,6,0,3,2,0.0

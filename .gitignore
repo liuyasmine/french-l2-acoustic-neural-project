@@ -1,0 +1,19 @@
+# Snakemake and cache
+.snakemake/
+__pycache__/
+**/__pycache__/
+.ipynb_checkpoints/
+*.log
+
+# macOS
+.DS_Store
+
+# Large raw data
+data/wav_et_textgrids/
+
+# Large neural feature files
+features/whisper/*.npz
+features/xlsr/*.npz
+
+# Optional temporary files
+*.tmp

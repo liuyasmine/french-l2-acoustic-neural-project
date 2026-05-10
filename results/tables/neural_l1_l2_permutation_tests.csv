@@ -1,0 +1,446 @@
+representation,phoneme_label,n_L1,n_L2,observed_cosine_distance,p_value,test,p_adj_bh,significant_bh
+whisper_layer20,a,1336,1763,0.1356964111328125,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,aː,0,1,,,not_enough_data,,False
+whisper_layer20,a̰,2,1,,,not_enough_data,,False
+whisper_layer20,b,56,45,0.03146398067474365,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,b̥,0,15,,,not_enough_data,,False
+whisper_layer20,ç,0,11,,,not_enough_data,,False
+whisper_layer20,d,517,668,0.010263919830322266,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ding.. k,1,0,,,not_enough_data,,False
+whisper_layer20,ding... d,185,114,0.01617431640625,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ding... i,2,0,,,not_enough_data,,False
+whisper_layer20,ding... j,0,1,,,not_enough_data,,False
+whisper_layer20,ding... k,1,3,,,not_enough_data,,False
+whisper_layer20,ding... l,6,1,,,not_enough_data,,False
+whisper_layer20,ding... p,2,3,,,not_enough_data,,False
+whisper_layer20,ding... t͡s,1,0,,,not_enough_data,,False
+whisper_layer20,ding... ɡ,1,2,,,not_enough_data,,False
+whisper_layer20,d̥,0,2,,,not_enough_data,,False
+whisper_layer20,d͡ʒ,0,2,,,not_enough_data,,False
+whisper_layer20,e,109,132,0.021868228912353516,0.06458708258348331,permutation_centroid_cosine_distance,0.06458708258348331,False
+whisper_layer20,f,648,720,0.058691322803497314,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,h,0,4,,,not_enough_data,,False
+whisper_layer20,i,908,962,0.02647334337234497,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,i̥,0,2,,,not_enough_data,,False
+whisper_layer20,j,156,168,0.024631261825561523,0.014597080583883223,permutation_centroid_cosine_distance,0.016161053503584998,True
+whisper_layer20,j̥,0,1,,,not_enough_data,,False
+whisper_layer20,k,161,171,0.027826309204101562,0.001999600079984003,permutation_centroid_cosine_distance,0.002479504099180164,True
+whisper_layer20,l,426,468,0.034128665924072266,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,lʲ,0,4,,,not_enough_data,,False
+whisper_layer20,l̝,0,1,,,not_enough_data,,False
+whisper_layer20,l̥,0,2,,,not_enough_data,,False
+whisper_layer20,l̰,0,1,,,not_enough_data,,False
+whisper_layer20,n,58,74,0.061287105083465576,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,n̰,0,1,,,not_enough_data,,False
+whisper_layer20,o,54,60,0.0065184831619262695,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,p,157,176,0.021652698516845703,0.026194761047790442,permutation_centroid_cosine_distance,0.027067919749383457,True
+whisper_layer20,pʰ,0,1,,,not_enough_data,,False
+whisper_layer20,r,0,1,,,not_enough_data,,False
+whisper_layer20,s,325,367,0.04312163591384888,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,sʲ,1,3,,,not_enough_data,,False
+whisper_layer20,sː,0,1,,,not_enough_data,,False
+whisper_layer20,t,810,897,0.10679584741592407,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,tʲ,0,4,,,not_enough_data,,False
+whisper_layer20,t͡s,53,60,0.056512296199798584,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,u,323,390,0.022676944732666016,0.0003999200159968006,permutation_centroid_cosine_distance,0.00059035811885242,True
+whisper_layer20,u:,0,1,,,not_enough_data,,False
+whisper_layer20,v,54,56,0.019304990768432617,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,v̥,0,2,,,not_enough_data,,False
+whisper_layer20,w,1296,1443,0.04278618097305298,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,x,2,1,,,not_enough_data,,False
+whisper_layer20,y,273,265,0.034619688987731934,0.0007998400319936012,permutation_centroid_cosine_distance,0.0011270473178091654,True
+whisper_layer20,y̥,0,1,,,not_enough_data,,False
+whisper_layer20,z,54,55,0.01463019847869873,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,æ,0,2,,,not_enough_data,,False
+whisper_layer20,ø,108,120,0.02598649263381958,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ø̰,0,1,,,not_enough_data,,False
+whisper_layer20,ŋ,0,7,,,not_enough_data,,False
+whisper_layer20,œ,0,1,,,not_enough_data,,False
+whisper_layer20,œ̃,0,1,,,not_enough_data,,False
+whisper_layer20,ɑ,608,399,0.03138977289199829,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ɑ̃,105,102,0.05106693506240845,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ɑ̃ː,0,1,,,not_enough_data,,False
+whisper_layer20,ɑ̰̃,1,0,,,not_enough_data,,False
+whisper_layer20,ɕ,0,2,,,not_enough_data,,False
+whisper_layer20,ə,30,87,0.08158618211746216,0.0009998000399920016,permutation_centroid_cosine_distance,0.0013475565756413935,True
+whisper_layer20,ə̰,4,7,,,not_enough_data,,False
+whisper_layer20,ɛ,162,185,0.029198825359344482,0.017196560687862426,permutation_centroid_cosine_distance,0.01838253039047363,True
+whisper_layer20,ɛ̃,0,5,,,not_enough_data,,False
+whisper_layer20,ɛ̰,1,0,,,not_enough_data,,False
+whisper_layer20,ɡ,105,111,0.017834901809692383,0.011597680463907219,permutation_centroid_cosine_distance,0.01331585534744903,True
+whisper_layer20,ɡ̥,2,7,,,not_enough_data,,False
+whisper_layer20,ɨ,0,2,,,not_enough_data,,False
+whisper_layer20,ɪ,0,12,,,not_enough_data,,False
+whisper_layer20,ɫ,0,3,,,not_enough_data,,False
+whisper_layer20,ɬ,0,2,,,not_enough_data,,False
+whisper_layer20,ʀ,9,35,,,not_enough_data,,False
+whisper_layer20,ʀ̥,0,4,,,not_enough_data,,False
+whisper_layer20,ʁ,1318,1394,0.08625668287277222,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ʁ̞,4,4,,,not_enough_data,,False
+whisper_layer20,ʁ̥,19,59,,,not_enough_data,,False
+whisper_layer20,ʂ,0,1,,,not_enough_data,,False
+whisper_layer20,ʃ,214,229,0.04281967878341675,0.0001999600079984003,permutation_centroid_cosine_distance,0.0003099380123975205,True
+whisper_layer20,ʃː,1,0,,,not_enough_data,,False
+whisper_layer20,ʉ,0,9,,,not_enough_data,,False
+whisper_layer20,ʐ,0,5,,,not_enough_data,,False
+whisper_layer20,ʒ,142,125,0.02609109878540039,0.001799640071985603,permutation_centroid_cosine_distance,0.002324535092981404,True
+whisper_layer20,ʒʲ,0,2,,,not_enough_data,,False
+whisper_layer20,ʒ̞,0,1,,,not_enough_data,,False
+whisper_layer20,ʒ̥,21,32,0.050592899322509766,0.004999000199960008,permutation_centroid_cosine_distance,0.005960346392260009,True
+whisper_layer20,ʝ,0,3,,,not_enough_data,,False
+whisper_layer6,a,1336,1763,0.28799766302108765,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,aː,0,1,,,not_enough_data,,False
+whisper_layer6,a̰,2,1,,,not_enough_data,,False
+whisper_layer6,b,56,45,0.24530452489852905,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,b̥,0,15,,,not_enough_data,,False
+whisper_layer6,ç,0,11,,,not_enough_data,,False
+whisper_layer6,d,517,668,0.06496334075927734,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ding.. k,1,0,,,not_enough_data,,False
+whisper_layer6,ding... d,185,114,0.10368692874908447,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ding... i,2,0,,,not_enough_data,,False
+whisper_layer6,ding... j,0,1,,,not_enough_data,,False
+whisper_layer6,ding... k,1,3,,,not_enough_data,,False
+whisper_layer6,ding... l,6,1,,,not_enough_data,,False
+whisper_layer6,ding... p,2,3,,,not_enough_data,,False
+whisper_layer6,ding... t͡s,1,0,,,not_enough_data,,False
+whisper_layer6,ding... ɡ,1,2,,,not_enough_data,,False
+whisper_layer6,d̥,0,2,,,not_enough_data,,False
+whisper_layer6,d͡ʒ,0,2,,,not_enough_data,,False
+whisper_layer6,e,109,132,0.2544456720352173,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,f,648,720,0.08977693319320679,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,h,0,4,,,not_enough_data,,False
+whisper_layer6,i,908,962,0.15554046630859375,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,i̥,0,2,,,not_enough_data,,False
+whisper_layer6,j,156,168,0.2365274429321289,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,j̥,0,1,,,not_enough_data,,False
+whisper_layer6,k,161,171,0.12132728099822998,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,l,426,468,0.10283273458480835,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,lʲ,0,4,,,not_enough_data,,False
+whisper_layer6,l̝,0,1,,,not_enough_data,,False
+whisper_layer6,l̥,0,2,,,not_enough_data,,False
+whisper_layer6,l̰,0,1,,,not_enough_data,,False
+whisper_layer6,n,58,74,0.1335276961326599,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,n̰,0,1,,,not_enough_data,,False
+whisper_layer6,o,54,60,0.17952829599380493,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,p,157,176,0.08295822143554688,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,pʰ,0,1,,,not_enough_data,,False
+whisper_layer6,r,0,1,,,not_enough_data,,False
+whisper_layer6,s,325,367,0.08346718549728394,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,sʲ,1,3,,,not_enough_data,,False
+whisper_layer6,sː,0,1,,,not_enough_data,,False
+whisper_layer6,t,810,897,0.1415877342224121,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,tʲ,0,4,,,not_enough_data,,False
+whisper_layer6,t͡s,53,60,0.11441642045974731,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,u,323,390,0.1408335566520691,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,u:,0,1,,,not_enough_data,,False
+whisper_layer6,v,54,56,0.1414945125579834,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,v̥,0,2,,,not_enough_data,,False
+whisper_layer6,w,1296,1443,0.23920834064483643,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,x,2,1,,,not_enough_data,,False
+whisper_layer6,y,273,265,0.12387102842330933,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,y̥,0,1,,,not_enough_data,,False
+whisper_layer6,z,54,55,0.12149226665496826,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,æ,0,2,,,not_enough_data,,False
+whisper_layer6,ø,108,120,0.23264002799987793,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ø̰,0,1,,,not_enough_data,,False
+whisper_layer6,ŋ,0,7,,,not_enough_data,,False
+whisper_layer6,œ,0,1,,,not_enough_data,,False
+whisper_layer6,œ̃,0,1,,,not_enough_data,,False
+whisper_layer6,ɑ,608,399,0.23330044746398926,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ɑ̃,105,102,0.2824564576148987,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ɑ̃ː,0,1,,,not_enough_data,,False
+whisper_layer6,ɑ̰̃,1,0,,,not_enough_data,,False
+whisper_layer6,ɕ,0,2,,,not_enough_data,,False
+whisper_layer6,ə,30,87,0.18843257427215576,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ə̰,4,7,,,not_enough_data,,False
+whisper_layer6,ɛ,162,185,0.1724252700805664,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ɛ̃,0,5,,,not_enough_data,,False
+whisper_layer6,ɛ̰,1,0,,,not_enough_data,,False
+whisper_layer6,ɡ,105,111,0.16054856777191162,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ɡ̥,2,7,,,not_enough_data,,False
+whisper_layer6,ɨ,0,2,,,not_enough_data,,False
+whisper_layer6,ɪ,0,12,,,not_enough_data,,False
+whisper_layer6,ɫ,0,3,,,not_enough_data,,False
+whisper_layer6,ɬ,0,2,,,not_enough_data,,False
+whisper_layer6,ʀ,9,35,,,not_enough_data,,False
+whisper_layer6,ʀ̥,0,4,,,not_enough_data,,False
+whisper_layer6,ʁ,1318,1394,0.13947510719299316,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ʁ̞,4,4,,,not_enough_data,,False
+whisper_layer6,ʁ̥,19,59,,,not_enough_data,,False
+whisper_layer6,ʂ,0,1,,,not_enough_data,,False
+whisper_layer6,ʃ,214,229,0.15149015188217163,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ʃː,1,0,,,not_enough_data,,False
+whisper_layer6,ʉ,0,9,,,not_enough_data,,False
+whisper_layer6,ʐ,0,5,,,not_enough_data,,False
+whisper_layer6,ʒ,142,125,0.126312255859375,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ʒʲ,0,2,,,not_enough_data,,False
+whisper_layer6,ʒ̞,0,1,,,not_enough_data,,False
+whisper_layer6,ʒ̥,21,32,0.21863162517547607,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+whisper_layer6,ʝ,0,3,,,not_enough_data,,False
+xlsr_layer18,a,1336,1763,0.21761316061019897,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,aː,0,1,,,not_enough_data,,False
+xlsr_layer18,a̰,2,1,,,not_enough_data,,False
+xlsr_layer18,b,56,45,0.09551262855529785,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,b̥,0,15,,,not_enough_data,,False
+xlsr_layer18,ç,0,11,,,not_enough_data,,False
+xlsr_layer18,d,517,668,0.06063079833984375,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ding.. k,1,0,,,not_enough_data,,False
+xlsr_layer18,ding... d,185,114,0.11708265542984009,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ding... i,2,0,,,not_enough_data,,False
+xlsr_layer18,ding... j,0,1,,,not_enough_data,,False
+xlsr_layer18,ding... k,1,3,,,not_enough_data,,False
+xlsr_layer18,ding... l,6,1,,,not_enough_data,,False
+xlsr_layer18,ding... p,2,3,,,not_enough_data,,False
+xlsr_layer18,ding... t͡s,1,0,,,not_enough_data,,False
+xlsr_layer18,ding... ɡ,1,2,,,not_enough_data,,False
+xlsr_layer18,d̥,0,2,,,not_enough_data,,False
+xlsr_layer18,d͡ʒ,0,2,,,not_enough_data,,False
+xlsr_layer18,e,109,132,0.17841506004333496,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,f,648,720,0.07025182247161865,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,h,0,4,,,not_enough_data,,False
+xlsr_layer18,i,908,962,0.15406614542007446,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,i̥,0,2,,,not_enough_data,,False
+xlsr_layer18,j,156,168,0.15948790311813354,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,j̥,0,1,,,not_enough_data,,False
+xlsr_layer18,k,161,171,0.07736968994140625,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,l,426,468,0.11488962173461914,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,lʲ,0,4,,,not_enough_data,,False
+xlsr_layer18,l̝,0,1,,,not_enough_data,,False
+xlsr_layer18,l̥,0,2,,,not_enough_data,,False
+xlsr_layer18,l̰,0,1,,,not_enough_data,,False
+xlsr_layer18,n,58,74,0.130571186542511,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,n̰,0,1,,,not_enough_data,,False
+xlsr_layer18,o,54,60,0.07279258966445923,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,p,157,176,0.06386113166809082,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,pʰ,0,1,,,not_enough_data,,False
+xlsr_layer18,r,0,1,,,not_enough_data,,False
+xlsr_layer18,s,325,367,0.07788527011871338,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,sʲ,1,3,,,not_enough_data,,False
+xlsr_layer18,sː,0,1,,,not_enough_data,,False
+xlsr_layer18,t,810,897,0.16973257064819336,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,tʲ,0,4,,,not_enough_data,,False
+xlsr_layer18,t͡s,53,60,0.08318912982940674,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,u,323,390,0.12887811660766602,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,u:,0,1,,,not_enough_data,,False
+xlsr_layer18,v,54,56,0.08957892656326294,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,v̥,0,2,,,not_enough_data,,False
+xlsr_layer18,w,1296,1443,0.18723714351654053,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,x,2,1,,,not_enough_data,,False
+xlsr_layer18,y,273,265,0.12909305095672607,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,y̥,0,1,,,not_enough_data,,False
+xlsr_layer18,z,54,55,0.08708631992340088,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,æ,0,2,,,not_enough_data,,False
+xlsr_layer18,ø,108,120,0.1460539698600769,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ø̰,0,1,,,not_enough_data,,False
+xlsr_layer18,ŋ,0,7,,,not_enough_data,,False
+xlsr_layer18,œ,0,1,,,not_enough_data,,False
+xlsr_layer18,œ̃,0,1,,,not_enough_data,,False
+xlsr_layer18,ɑ,608,399,0.11419713497161865,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ɑ̃,105,102,0.18497353792190552,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ɑ̃ː,0,1,,,not_enough_data,,False
+xlsr_layer18,ɑ̰̃,1,0,,,not_enough_data,,False
+xlsr_layer18,ɕ,0,2,,,not_enough_data,,False
+xlsr_layer18,ə,30,87,0.16054266691207886,0.0003999200159968006,permutation_centroid_cosine_distance,0.0003999200159968006,True
+xlsr_layer18,ə̰,4,7,,,not_enough_data,,False
+xlsr_layer18,ɛ,162,185,0.13374274969100952,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ɛ̃,0,5,,,not_enough_data,,False
+xlsr_layer18,ɛ̰,1,0,,,not_enough_data,,False
+xlsr_layer18,ɡ,105,111,0.09056490659713745,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ɡ̥,2,7,,,not_enough_data,,False
+xlsr_layer18,ɨ,0,2,,,not_enough_data,,False
+xlsr_layer18,ɪ,0,12,,,not_enough_data,,False
+xlsr_layer18,ɫ,0,3,,,not_enough_data,,False
+xlsr_layer18,ɬ,0,2,,,not_enough_data,,False
+xlsr_layer18,ʀ,9,35,,,not_enough_data,,False
+xlsr_layer18,ʀ̥,0,4,,,not_enough_data,,False
+xlsr_layer18,ʁ,1318,1394,0.11730349063873291,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ʁ̞,4,4,,,not_enough_data,,False
+xlsr_layer18,ʁ̥,19,59,,,not_enough_data,,False
+xlsr_layer18,ʂ,0,1,,,not_enough_data,,False
+xlsr_layer18,ʃ,214,229,0.08467745780944824,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ʃː,1,0,,,not_enough_data,,False
+xlsr_layer18,ʉ,0,9,,,not_enough_data,,False
+xlsr_layer18,ʐ,0,5,,,not_enough_data,,False
+xlsr_layer18,ʒ,142,125,0.08468258380889893,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ʒʲ,0,2,,,not_enough_data,,False
+xlsr_layer18,ʒ̞,0,1,,,not_enough_data,,False
+xlsr_layer18,ʒ̥,21,32,0.15867000818252563,0.0001999600079984003,permutation_centroid_cosine_distance,0.000206625341598347,True
+xlsr_layer18,ʝ,0,3,,,not_enough_data,,False
+xlsr_layer3,a,1336,1763,0.2819274663925171,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,aː,0,1,,,not_enough_data,,False
+xlsr_layer3,a̰,2,1,,,not_enough_data,,False
+xlsr_layer3,b,56,45,0.26467031240463257,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,b̥,0,15,,,not_enough_data,,False
+xlsr_layer3,ç,0,11,,,not_enough_data,,False
+xlsr_layer3,d,517,668,0.11393988132476807,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ding.. k,1,0,,,not_enough_data,,False
+xlsr_layer3,ding... d,185,114,0.23540133237838745,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ding... i,2,0,,,not_enough_data,,False
+xlsr_layer3,ding... j,0,1,,,not_enough_data,,False
+xlsr_layer3,ding... k,1,3,,,not_enough_data,,False
+xlsr_layer3,ding... l,6,1,,,not_enough_data,,False
+xlsr_layer3,ding... p,2,3,,,not_enough_data,,False
+xlsr_layer3,ding... t͡s,1,0,,,not_enough_data,,False
+xlsr_layer3,ding... ɡ,1,2,,,not_enough_data,,False
+xlsr_layer3,d̥,0,2,,,not_enough_data,,False
+xlsr_layer3,d͡ʒ,0,2,,,not_enough_data,,False
+xlsr_layer3,e,109,132,0.33050215244293213,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,f,648,720,0.13174015283584595,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,h,0,4,,,not_enough_data,,False
+xlsr_layer3,i,908,962,0.2840948700904846,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,i̥,0,2,,,not_enough_data,,False
+xlsr_layer3,j,156,168,0.3732788562774658,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,j̥,0,1,,,not_enough_data,,False
+xlsr_layer3,k,161,171,0.1558409333229065,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,l,426,468,0.18699657917022705,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,lʲ,0,4,,,not_enough_data,,False
+xlsr_layer3,l̝,0,1,,,not_enough_data,,False
+xlsr_layer3,l̥,0,2,,,not_enough_data,,False
+xlsr_layer3,l̰,0,1,,,not_enough_data,,False
+xlsr_layer3,n,58,74,0.2008439302444458,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,n̰,0,1,,,not_enough_data,,False
+xlsr_layer3,o,54,60,0.19214099645614624,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,p,157,176,0.11003232002258301,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,pʰ,0,1,,,not_enough_data,,False
+xlsr_layer3,r,0,1,,,not_enough_data,,False
+xlsr_layer3,s,325,367,0.141837477684021,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,sʲ,1,3,,,not_enough_data,,False
+xlsr_layer3,sː,0,1,,,not_enough_data,,False
+xlsr_layer3,t,810,897,0.21517765522003174,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,tʲ,0,4,,,not_enough_data,,False
+xlsr_layer3,t͡s,53,60,0.11525487899780273,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,u,323,390,0.19743609428405762,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,u:,0,1,,,not_enough_data,,False
+xlsr_layer3,v,54,56,0.20556598901748657,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,v̥,0,2,,,not_enough_data,,False
+xlsr_layer3,w,1296,1443,0.24024522304534912,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,x,2,1,,,not_enough_data,,False
+xlsr_layer3,y,273,265,0.20382630825042725,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,y̥,0,1,,,not_enough_data,,False
+xlsr_layer3,z,54,55,0.16279226541519165,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,æ,0,2,,,not_enough_data,,False
+xlsr_layer3,ø,108,120,0.23598915338516235,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ø̰,0,1,,,not_enough_data,,False
+xlsr_layer3,ŋ,0,7,,,not_enough_data,,False
+xlsr_layer3,œ,0,1,,,not_enough_data,,False
+xlsr_layer3,œ̃,0,1,,,not_enough_data,,False
+xlsr_layer3,ɑ,608,399,0.23125016689300537,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ɑ̃,105,102,0.31287550926208496,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ɑ̃ː,0,1,,,not_enough_data,,False
+xlsr_layer3,ɑ̰̃,1,0,,,not_enough_data,,False
+xlsr_layer3,ɕ,0,2,,,not_enough_data,,False
+xlsr_layer3,ə,30,87,0.2561981678009033,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ə̰,4,7,,,not_enough_data,,False
+xlsr_layer3,ɛ,162,185,0.24131524562835693,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ɛ̃,0,5,,,not_enough_data,,False
+xlsr_layer3,ɛ̰,1,0,,,not_enough_data,,False
+xlsr_layer3,ɡ,105,111,0.1835002303123474,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ɡ̥,2,7,,,not_enough_data,,False
+xlsr_layer3,ɨ,0,2,,,not_enough_data,,False
+xlsr_layer3,ɪ,0,12,,,not_enough_data,,False
+xlsr_layer3,ɫ,0,3,,,not_enough_data,,False
+xlsr_layer3,ɬ,0,2,,,not_enough_data,,False
+xlsr_layer3,ʀ,9,35,,,not_enough_data,,False
+xlsr_layer3,ʀ̥,0,4,,,not_enough_data,,False
+xlsr_layer3,ʁ,1318,1394,0.17678672075271606,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ʁ̞,4,4,,,not_enough_data,,False
+xlsr_layer3,ʁ̥,19,59,,,not_enough_data,,False
+xlsr_layer3,ʂ,0,1,,,not_enough_data,,False
+xlsr_layer3,ʃ,214,229,0.15845537185668945,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ʃː,1,0,,,not_enough_data,,False
+xlsr_layer3,ʉ,0,9,,,not_enough_data,,False
+xlsr_layer3,ʐ,0,5,,,not_enough_data,,False
+xlsr_layer3,ʒ,142,125,0.16045451164245605,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ʒʲ,0,2,,,not_enough_data,,False
+xlsr_layer3,ʒ̞,0,1,,,not_enough_data,,False
+xlsr_layer3,ʒ̥,21,32,0.24634313583374023,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer3,ʝ,0,3,,,not_enough_data,,False
+xlsr_layer9,a,1336,1763,0.13491559028625488,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,aː,0,1,,,not_enough_data,,False
+xlsr_layer9,a̰,2,1,,,not_enough_data,,False
+xlsr_layer9,b,56,45,0.08663314580917358,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,b̥,0,15,,,not_enough_data,,False
+xlsr_layer9,ç,0,11,,,not_enough_data,,False
+xlsr_layer9,d,517,668,0.04443866014480591,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ding.. k,1,0,,,not_enough_data,,False
+xlsr_layer9,ding... d,185,114,0.0703192949295044,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ding... i,2,0,,,not_enough_data,,False
+xlsr_layer9,ding... j,0,1,,,not_enough_data,,False
+xlsr_layer9,ding... k,1,3,,,not_enough_data,,False
+xlsr_layer9,ding... l,6,1,,,not_enough_data,,False
+xlsr_layer9,ding... p,2,3,,,not_enough_data,,False
+xlsr_layer9,ding... t͡s,1,0,,,not_enough_data,,False
+xlsr_layer9,ding... ɡ,1,2,,,not_enough_data,,False
+xlsr_layer9,d̥,0,2,,,not_enough_data,,False
+xlsr_layer9,d͡ʒ,0,2,,,not_enough_data,,False
+xlsr_layer9,e,109,132,0.1417311429977417,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,f,648,720,0.07675695419311523,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,h,0,4,,,not_enough_data,,False
+xlsr_layer9,i,908,962,0.11561793088912964,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,i̥,0,2,,,not_enough_data,,False
+xlsr_layer9,j,156,168,0.08754342794418335,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,j̥,0,1,,,not_enough_data,,False
+xlsr_layer9,k,161,171,0.05427753925323486,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,l,426,468,0.058264076709747314,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,lʲ,0,4,,,not_enough_data,,False
+xlsr_layer9,l̝,0,1,,,not_enough_data,,False
+xlsr_layer9,l̥,0,2,,,not_enough_data,,False
+xlsr_layer9,l̰,0,1,,,not_enough_data,,False
+xlsr_layer9,n,58,74,0.08205866813659668,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,n̰,0,1,,,not_enough_data,,False
+xlsr_layer9,o,54,60,0.048434436321258545,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,p,157,176,0.045908451080322266,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,pʰ,0,1,,,not_enough_data,,False
+xlsr_layer9,r,0,1,,,not_enough_data,,False
+xlsr_layer9,s,325,367,0.05371206998825073,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,sʲ,1,3,,,not_enough_data,,False
+xlsr_layer9,sː,0,1,,,not_enough_data,,False
+xlsr_layer9,t,810,897,0.16884475946426392,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,tʲ,0,4,,,not_enough_data,,False
+xlsr_layer9,t͡s,53,60,0.07362359762191772,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,u,323,390,0.05544912815093994,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,u:,0,1,,,not_enough_data,,False
+xlsr_layer9,v,54,56,0.08012652397155762,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,v̥,0,2,,,not_enough_data,,False
+xlsr_layer9,w,1296,1443,0.12106585502624512,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,x,2,1,,,not_enough_data,,False
+xlsr_layer9,y,273,265,0.06093025207519531,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,y̥,0,1,,,not_enough_data,,False
+xlsr_layer9,z,54,55,0.06378746032714844,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,æ,0,2,,,not_enough_data,,False
+xlsr_layer9,ø,108,120,0.1168321967124939,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ø̰,0,1,,,not_enough_data,,False
+xlsr_layer9,ŋ,0,7,,,not_enough_data,,False
+xlsr_layer9,œ,0,1,,,not_enough_data,,False
+xlsr_layer9,œ̃,0,1,,,not_enough_data,,False
+xlsr_layer9,ɑ,608,399,0.07136774063110352,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ɑ̃,105,102,0.12033838033676147,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ɑ̃ː,0,1,,,not_enough_data,,False
+xlsr_layer9,ɑ̰̃,1,0,,,not_enough_data,,False
+xlsr_layer9,ɕ,0,2,,,not_enough_data,,False
+xlsr_layer9,ə,30,87,0.10791945457458496,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ə̰,4,7,,,not_enough_data,,False
+xlsr_layer9,ɛ,162,185,0.07600522041320801,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ɛ̃,0,5,,,not_enough_data,,False
+xlsr_layer9,ɛ̰,1,0,,,not_enough_data,,False
+xlsr_layer9,ɡ,105,111,0.05082988739013672,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ɡ̥,2,7,,,not_enough_data,,False
+xlsr_layer9,ɨ,0,2,,,not_enough_data,,False
+xlsr_layer9,ɪ,0,12,,,not_enough_data,,False
+xlsr_layer9,ɫ,0,3,,,not_enough_data,,False
+xlsr_layer9,ɬ,0,2,,,not_enough_data,,False
+xlsr_layer9,ʀ,9,35,,,not_enough_data,,False
+xlsr_layer9,ʀ̥,0,4,,,not_enough_data,,False
+xlsr_layer9,ʁ,1318,1394,0.11610233783721924,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ʁ̞,4,4,,,not_enough_data,,False
+xlsr_layer9,ʁ̥,19,59,,,not_enough_data,,False
+xlsr_layer9,ʂ,0,1,,,not_enough_data,,False
+xlsr_layer9,ʃ,214,229,0.08363115787506104,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ʃː,1,0,,,not_enough_data,,False
+xlsr_layer9,ʉ,0,9,,,not_enough_data,,False
+xlsr_layer9,ʐ,0,5,,,not_enough_data,,False
+xlsr_layer9,ʒ,142,125,0.05365633964538574,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ʒʲ,0,2,,,not_enough_data,,False
+xlsr_layer9,ʒ̞,0,1,,,not_enough_data,,False
+xlsr_layer9,ʒ̥,21,32,0.1089407205581665,0.0001999600079984003,permutation_centroid_cosine_distance,0.0001999600079984003,True
+xlsr_layer9,ʝ,0,3,,,not_enough_data,,False
